@@ -4,3 +4,4 @@ first00
 twice01
 new_str_2
 new_str
+super_nova
