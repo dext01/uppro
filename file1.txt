@@ -1,0 +1,4 @@
+file1
+
+first00
+twice01
