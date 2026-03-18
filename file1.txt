@@ -1,7 +1,6 @@
 file1
 
 first00
-twice01
-new_str_2
-new_str
+twice0__s
+new_str 2
 super_nova
